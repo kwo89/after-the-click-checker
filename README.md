@@ -6,7 +6,7 @@
 
 ## The idea in one minute
 
-A paid campaign is more than the ad. Much of what decides whether a click becomes a lead happens after it:
+The ad's job ends at the click. What that click is worth is decided after it: whether it turns into a lead, a booked call, a purchase or a sale, and whether the conversion event tells the ad platform what actually happened. Typical breaks:
 
 - **The offer.** The ad promotes a free trial; the page only offers a demo.
 - **The message.** The ad speaks to finance teams; the page speaks to everyone.
