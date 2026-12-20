@@ -6,7 +6,7 @@
 
 These hold for every part of the system and every future change to it.
 
-- **Assessment only.** Every finding gives evidence and the next fact to verify. The scanner never writes replacement copy or pages, and never claims to know why an account stalled.
+- **Assessment only.** Every finding gives evidence and the next fact to verify. The scanner never writes replacement copy or pages, and never claims to know why a campaign performs the way it does.
 - **Never submit.** It never submits a form, books a slot or sends an inquiry on a scanned site.
 - **Evidence or nothing.** Every finding carries evidence, or it is dropped.
 - **No guessing on business decisions.** Decisions that depend on the business are never judged without the facts they depend on.

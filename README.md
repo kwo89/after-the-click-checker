@@ -6,7 +6,7 @@
 
 ## The idea in one minute
 
-When an ad account stops improving, the usual next step is a new ad. But the cause can sit anywhere after the click:
+A paid campaign is more than the ad. Much of what decides whether a click becomes a lead happens after it:
 
 - **The offer.** The ad promotes a free trial; the page only offers a demo.
 - **The message.** The ad speaks to finance teams; the page speaks to everyone.
@@ -15,9 +15,13 @@ When an ad account stops improving, the usual next step is a new ad. But the cau
 - **The flow.** Nothing says what happens after requesting a demo.
 - **The tracking.** The page counts a page view or a form start as the conversion, so the ad platform learns to find people who never buy.
 
-None of these show up as errors in the ad account. All of them can be found from the public ad and the page itself.
+None of these show up as errors in the ad account. All of them can be found from the public ad and the page itself, so they can be caught at any point in a campaign's life:
 
-After the Click Checker reviews them and shows its evidence. Every finding says what was seen, why it matters and the next fact to verify. It does not claim to know why an account stalled.
+- **Before launch**, as a check on a new campaign and the page it points to.
+- **In a regular review**, to catch an offer that has ended, a page that has changed or tracking that has broken.
+- **When results stall**, so the next change is not automatically a new ad when the cause sits after the click.
+
+After the Click Checker reviews them and shows its evidence. Every finding says what was seen, why it matters and the next fact to verify. It points to where to look; it does not claim to know why a campaign performs the way it does.
 
 It is built as an **agent skill**: a set of instructions, criteria and small scripts that an AI agent follows. A person can run it through their own agent, and an agent that builds pages or runs ad accounts can run it on its own work.
 
